@@ -3,8 +3,7 @@ A performance step sequencer for Monome Grid using iii
 
 Current Version 2.2.1
 
-[![stepiii 2.0 demo](img/stepiii_2.0_thumbnail.jpg)](https://www.youtube.com/watch?v=aojaf-PSalU)
-
+![stepiii 2.2 thumbnail](img/stepiii_2.2_thumbnail.jpg)
 
 ## Overview
 Stepiii is an adaptable 7-track 64-step sequencer with live performance in mind. It uses an intuitive UI and workflow to allow for quick pattern adjustments, instant preset swaps, and on-device configuration. 
